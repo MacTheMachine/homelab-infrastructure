@@ -16,4 +16,4 @@ While my physical layout utilizes high-performance UniFi switching fabrics and 2
 * **Host Defense Monitoring:** Deployed Splunk agents across production Linux LXC containers and Proxmox compute blocks, parsing telemetry logs into Splunk dashboards for real-time security alerting and operational visibility.
 
 ---
-*Active Track: Preparing for Cisco CCNA Certification (Target Exam Date: August 2026)*
+*Active Track: Preparing for Cisco CCNA Certification (Target Exam Date: June 2027)*
